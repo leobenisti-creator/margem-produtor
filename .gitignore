@@ -1,0 +1,6 @@
+﻿dist/
+node_modules/
+*.tsbuildinfo
+docs/
+.superpowers/
+00_COMECE_AQUI.md
